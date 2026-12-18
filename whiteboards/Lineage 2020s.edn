@@ -1,0 +1,201 @@
+{:blocks (
+{:block/created-at 1794919832264
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke "green"
+:index 3
+:scale [1 1]
+:refs []
+:scaleLevel "md"
+:fill "green"
+:type "ellipse"
+:size [368 384]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "c4b02ef0-95a1-11f1-9b2b-413bceb08955"
+:fontWeight 400
+:noFill false
+:point [408 -632]
+:fontSize 20
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:nonce 1786465744918
+:italic false}}
+:block/updated-at 1794919832264} 
+{:block/created-at 1794919778921
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "P"
+:stroke "green"
+:rotation 0
+:collapsed false
+:borderRadius 8
+:index 1
+:scale [1 1]
+:pageId "Scenario/Multi-AI"
+:scaleLevel "md"
+:fill "green"
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [248 112.99999248238684]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "7acec300-95a1-11f1-9b2b-413bceb08955"
+:noFill false
+:point [584 -688]
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:collapsedHeight 0
+:nonce 1786465621277}}
+:block/updated-at 1794919778921} 
+{:block/created-at 1794919832266
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke ""
+:index 4
+:scale [1 1]
+:fill ""
+:type "line"
+:strokeType "line"
+:strokeWidth 1
+:opacity 1
+:label ""
+:id "c4b05600-95a1-11f1-9b2b-413bceb08955"
+:fontWeight 400
+:noFill true
+:point [780 -462.75]
+:fontSize 20
+:handles 
+{:start 
+{:id "start"
+:canBind true
+:point [267 0]
+:bindingId "c4b05601-95a1-11f1-9b2b-413bceb08955"}
+:end 
+{:id "end"
+:canBind true
+:point [0 13.35]
+:bindingId "c4b05602-95a1-11f1-9b2b-413bceb08955"}}
+:decorations 
+{:end "arrow"}
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:nonce 1786465744785
+:italic false}}
+:block/updated-at 1794919832266} 
+{:block/created-at 1794919797897
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "P"
+:stroke "blue"
+:collapsed false
+:borderRadius 8
+:index 2
+:scale [1 1]
+:pageId "Scenario/Multi-AI/004"
+:scaleLevel "md"
+:fill "blue"
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [400 92.99999002343877]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "942238a0-95a1-11f1-9b2b-413bceb08955"
+:noFill false
+:point [576 -232]
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:collapsedHeight 0
+:nonce 1786465663638}}
+:block/updated-at 1794919797897} 
+{:block/created-at 1794919784393
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:stroke "green"
+:index 0
+:scale [1 1]
+:scaleLevel "md"
+:fill "green"
+:type "ellipse"
+:size [368 384]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:label ""
+:id "74a0bb00-95a1-11f1-9b2b-413bceb08955"
+:fontWeight 400
+:noFill false
+:point [1048 -664]
+:fontSize 20
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:nonce 1786465610834
+:italic false}}
+:block/updated-at 1794919784393} 
+{:block/created-at 1794919834445
+:block/properties 
+{:ls-type :whiteboard-shape
+:logseq.tldraw.shape 
+{:blockType "P"
+:stroke "green"
+:rotation 0
+:collapsed false
+:borderRadius 8
+:index 5
+:scale [1 1]
+:pageId "Scenario/Multi-AI/001/Two LLMs Debate a Policy"
+:scaleLevel "md"
+:fill "green"
+:compact false
+:isAutoResizing true
+:type "logseq-portal"
+:size [720 1143.9687605163194]
+:strokeType "line"
+:strokeWidth 2
+:opacity 1
+:id "ca6620c0-95a1-11f1-9b2b-413bceb08955"
+:noFill false
+:isLocked false
+:point [-136 -776]
+:parentId "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:collapsedHeight 0
+:nonce 1786465754630}}
+:block/updated-at 1794919834445})
+:pages (
+{:block/uuid #uuid "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:block/properties 
+{:ls-type :whiteboard-page
+:logseq.tldraw.page 
+{:id "6a2ea8af-5024-41b9-a7a7-7a21f18e2686"
+:name "lineage 2020s"
+:bindings 
+{:c4b05601-95a1-11f1-9b2b-413bceb08955 
+{:id "c4b05601-95a1-11f1-9b2b-413bceb08955"
+:type "line"
+:fromId "c4b05600-95a1-11f1-9b2b-413bceb08955"
+:toId "74a0bb00-95a1-11f1-9b2b-413bceb08955"
+:handleId "start"
+:point [0.5 0.5]
+:distance 4}
+:c4b05602-95a1-11f1-9b2b-413bceb08955 
+{:id "c4b05602-95a1-11f1-9b2b-413bceb08955"
+:type "line"
+:fromId "c4b05600-95a1-11f1-9b2b-413bceb08955"
+:toId "c4b02ef0-95a1-11f1-9b2b-413bceb08955"
+:handleId "end"
+:point [0.5 0.5]
+:distance 4}}
+:nonce 1
+:assets []
+:shapes-index ("74a0bb00-95a1-11f1-9b2b-413bceb08955" "7acec300-95a1-11f1-9b2b-413bceb08955" "942238a0-95a1-11f1-9b2b-413bceb08955" "c4b02ef0-95a1-11f1-9b2b-413bceb08955" "c4b05600-95a1-11f1-9b2b-413bceb08955" "ca6620c0-95a1-11f1-9b2b-413bceb08955")}}
+:block/updated-at 1794919834435
+:block/created-at 1781442735680
+:block/type "whiteboard"
+:block/name "lineage 2020s"
+:block/original-name "Lineage 2020s"})}
