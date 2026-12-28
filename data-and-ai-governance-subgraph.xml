@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DAIG Subgraph Projection — RDF/XML
+  Generated: 2026-06-18 (JDN 2461210)
+  Period:    C12
+  Source:    ~/ws/ai/pages/Data & AI Governance*.md
+  Intent:    Machine-readable projection of the Data & AI Governance Logseq sub-graph.
+             Suitable for Collibra CSV import (via SilkPage XSLT), SKOS indexing,
+             and DCAT catalogue registration.
+-->
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcat="http://www.w3.org/ns/dcat#"
+  xmlns:prov="http://www.w3.org/ns/prov#"
+  xmlns:time="http://www.w3.org/2006/time#"
+  xmlns:singine="http://singine.io/ontology#"
+  xmlns:bcbs="https://www.bis.org/publ/bcbs239#"
+  xmlns:ir2008="http://ir2008.be/engineering#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+  <!-- ================================================================
+       Ontology Declaration
+  ================================================================ -->
+  <owl:Ontology rdf:about="http://singine.io/ontology#daig-subgraph">
+    <rdfs:label xml:lang="en">Data &amp; AI Governance Subgraph</rdfs:label>
+    <rdfs:comment xml:lang="en">RDF/XML projection of the DAIG Logseq pages at ~/ws/ai/pages/. Assessment date: 2026-06-18. Period: C12.</rdfs:comment>
+    <prov:generatedAtTime rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-06-18T00:00:00Z</prov:generatedAtTime>
+    <singine:periodCode>C12</singine:periodCode>
+    <singine:jdn rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2461210</singine:jdn>
+  </owl:Ontology>
+
+  <!-- ================================================================
+       SKOS Concept Scheme — DAIG
+  ================================================================ -->
+  <skos:ConceptScheme rdf:about="http://singine.io/ontology#scheme/daig">
+    <skos:prefLabel xml:lang="en">Data &amp; AI Governance</skos:prefLabel>
+    <skos:altLabel xml:lang="en">DAIG</skos:altLabel>
+    <singine:assetCode>DAIG</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance</singine:logseqPage>
+    <singine:bcbs239Compliance>partial</singine:bcbs239Compliance>
+    <singine:lastAssessed rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-06-18</singine:lastAssessed>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/data-governance"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/ai-governance"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/bcbs239"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/three-clock-model"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/khcal"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/platform-sync"/>
+    <skos:hasTopConcept rdf:resource="http://singine.io/ontology#concept/taxonomy"/>
+  </skos:ConceptScheme>
+
+  <!-- ================================================================
+       Level-2 Pillar Concepts
+  ================================================================ -->
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/data-governance">
+    <skos:prefLabel xml:lang="en">Data Governance</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>DAGO</singine:assetCode>
+    <singine:logseqPage>Data Governance</singine:logseqPage>
+    <skos:definition xml:lang="en">Policies, ownership, quality, lineage, access, and retention of data assets.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/ai-governance"/>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/collibra"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/ai-governance">
+    <skos:prefLabel xml:lang="en">AI Governance</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>AIGOV</singine:assetCode>
+    <singine:logseqPage>AI Governance</singine:logseqPage>
+    <skos:definition xml:lang="en">Ethics, bias monitoring, accountability, and risk tiering for AI systems.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/data-governance"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-dimensions">
+    <skos:prefLabel xml:lang="en">DQ Dimensions</skos:prefLabel>
+    <skos:altLabel xml:lang="en">Data Quality Dimensions</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>DQAS</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/DQ Dimensions</singine:logseqPage>
+    <skos:definition xml:lang="en">11-dimension framework for measuring data health. Assessment 2026-06-18: 2 LOW / 1 LOW-MEDIUM / 8 MEDIUM.</skos:definition>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-01-completeness"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-02-uniqueness"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-03-timeliness"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-04-validity"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-05-accuracy"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-06-consistency"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-07-integrity"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-08-conformity"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-09-accessibility"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-10-relevance"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/dq-11-credibility"/>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/bcbs239"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/bcbs239">
+    <skos:prefLabel xml:lang="en">BCBS 239</skos:prefLabel>
+    <skos:altLabel xml:lang="en">Basel Committee Risk Data Principles</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>BCBS</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/BCBS 239</singine:logseqPage>
+    <skos:definition xml:lang="en">BIS 2013-01-07. 14 principles for risk data aggregation and risk reporting.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <bcbs:principleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</bcbs:principleCount>
+    <bcbs:complianceStatus>partial</bcbs:complianceStatus>
+    <bcbs:assessmentDate rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-06-18</bcbs:assessmentDate>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/jurisdictions">
+    <skos:prefLabel xml:lang="en">Jurisdictions</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>JRSD</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/Jurisdictions</singine:logseqPage>
+    <skos:definition xml:lang="en">Active regulatory and contractual authorities governing the platform.</skos:definition>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/jurisdiction-bis"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/jurisdiction-ir2008"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/jurisdiction-kbc"/>
+    <skos:narrower rdf:resource="http://singine.io/ontology#concept/jurisdiction-c12"/>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/bcbs239"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/three-clock-model">
+    <skos:prefLabel xml:lang="en">Three-Clock Model</skos:prefLabel>
+    <skos:altLabel xml:lang="en">content-meta-time temporal governance</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>TCLK</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/Three-Clock Model</singine:logseqPage>
+    <skos:definition xml:lang="en">Temporal governance framework distinguishing content (hours–days), meta (weeks–months), and time (organisational periods) object classes.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/khcal"/>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/khcal">
+    <skos:prefLabel xml:lang="en">KHCal</skos:prefLabel>
+    <skos:altLabel xml:lang="en">Khorshidi-Hijri Calendar</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>KHCL</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/KHCal</singine:logseqPage>
+    <skos:definition xml:lang="en">Composite multi-calendar alignment: Jalali (Solar Hijri), Gregorian, and Hijri Qamari with seasons and organisational period annotation.</skos:definition>
+    <time:inXSDDateTimeStamp rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-06-18</time:inXSDDateTimeStamp>
+    <singine:jdn rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2461210</singine:jdn>
+    <singine:jalaliDate>29 Khordad 1405</singine:jalaliDate>
+    <singine:hijriDate>3 Muharram 1448 AH</singine:hijriDate>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/three-clock-model"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/taxonomy">
+    <skos:prefLabel xml:lang="en">Taxonomy</skos:prefLabel>
+    <skos:altLabel xml:lang="en">DAIG Taxonomy</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>BTRM</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/Taxonomy</singine:logseqPage>
+    <skos:definition xml:lang="en">Three-level term hierarchy: Umbrella → Pillars → Leaf concepts. Asset codes throughout.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/data-governance"/>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/platform-sync">
+    <skos:prefLabel xml:lang="en">Platform Sync</skos:prefLabel>
+    <skos:altLabel xml:lang="en">Databricks Snowflake Collibra Sync</skos:altLabel>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>SYNC</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/Platform Sync</singine:logseqPage>
+    <skos:definition xml:lang="en">Governed metadata and lineage route connecting Databricks and Snowflake through Collibra, Singine, and SilkPage.</skos:definition>
+    <skos:related rdf:resource="http://singine.io/ontology#dataset/databricks"/>
+    <skos:related rdf:resource="http://singine.io/ontology#dataset/snowflake"/>
+    <skos:related rdf:resource="http://singine.io/ontology#dataset/collibra"/>
+    <skos:related rdf:resource="http://singine.io/ontology#dataset/singine"/>
+    <skos:related rdf:resource="http://singine.io/ontology#dataset/silkpage"/>
+  </skos:Concept>
+
+  <!-- ================================================================
+       DQ Dimension Leaf Concepts (11)
+  ================================================================ -->
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-01-completeness">
+    <skos:prefLabel xml:lang="en">DQ-01 Completeness</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P4</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-02-uniqueness">
+    <skos:prefLabel xml:lang="en">DQ-02 Uniqueness</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>LOW</singine:dqScore>
+    <bcbs:principle>P3</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-03-timeliness">
+    <skos:prefLabel xml:lang="en">DQ-03 Timeliness</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>LOW-MEDIUM</singine:dqScore>
+    <bcbs:principle>P5</bcbs:principle>
+    <bcbs:principle>P10</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-04-validity">
+    <skos:prefLabel xml:lang="en">DQ-04 Validity</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P9</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-05-accuracy">
+    <skos:prefLabel xml:lang="en">DQ-05 Accuracy</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P3</bcbs:principle>
+    <bcbs:principle>P7</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-06-consistency">
+    <skos:prefLabel xml:lang="en">DQ-06 Consistency</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>LOW</singine:dqScore>
+    <bcbs:principle>P3</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-07-integrity">
+    <skos:prefLabel xml:lang="en">DQ-07 Integrity</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P3</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-08-conformity">
+    <skos:prefLabel xml:lang="en">DQ-08 Conformity</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P6</bcbs:principle>
+    <bcbs:principle>P9</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-09-accessibility">
+    <skos:prefLabel xml:lang="en">DQ-09 Accessibility</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P2</bcbs:principle>
+    <bcbs:principle>P11</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-10-relevance">
+    <skos:prefLabel xml:lang="en">DQ-10 Relevance</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P8</bcbs:principle>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/dq-11-credibility">
+    <skos:prefLabel xml:lang="en">DQ-11 Credibility</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/dq-dimensions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:dqScore>MEDIUM</singine:dqScore>
+    <bcbs:principle>P1</bcbs:principle>
+  </skos:Concept>
+
+  <!-- ================================================================
+       Jurisdiction Leaf Concepts (4)
+  ================================================================ -->
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/jurisdiction-bis">
+    <skos:prefLabel xml:lang="en">BIS Global</skos:prefLabel>
+    <skos:altLabel xml:lang="en">Bank for International Settlements</skos:altLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>JRSD</singine:assetCode>
+    <singine:territorialScope>GLOBAL</singine:territorialScope>
+    <singine:namespace>https://www.bis.org/publ/bcbs239#</singine:namespace>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/jurisdiction-ir2008">
+    <skos:prefLabel xml:lang="en">IR2008 Belgium</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>JRSD</singine:assetCode>
+    <singine:territorialScope>COUNTRY</singine:territorialScope>
+    <singine:namespace rdf:resource="http://ir2008.be/engineering#"/>
+    <ir2008:initiative>IR2008 Engineering Initiative</ir2008:initiative>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/jurisdiction-kbc">
+    <skos:prefLabel xml:lang="en">KBC Brussels</skos:prefLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>JRSD</singine:assetCode>
+    <singine:territorialScope>CITY</singine:territorialScope>
+    <singine:namespace>urn:singine:jurisdiction:be:brussels:</singine:namespace>
+  </skos:Concept>
+
+  <skos:Concept rdf:about="http://singine.io/ontology#concept/jurisdiction-c12">
+    <skos:prefLabel xml:lang="en">C12 Mandate</skos:prefLabel>
+    <skos:altLabel xml:lang="en">PeriodCode C12</skos:altLabel>
+    <skos:broader rdf:resource="http://singine.io/ontology#concept/jurisdictions"/>
+    <skos:inScheme rdf:resource="http://singine.io/ontology#scheme/daig"/>
+    <singine:assetCode>PRDC</singine:assetCode>
+    <singine:territorialScope>GLOBAL</singine:territorialScope>
+    <singine:namespace>http://singine.io/ontology#period/C12</singine:namespace>
+    <singine:periodCode>C12</singine:periodCode>
+  </skos:Concept>
+
+  <!-- ================================================================
+       Platform Resources (Databricks, Snowflake, Singine, SilkPage, Collibra)
+  ================================================================ -->
+
+  <dcat:Catalog rdf:about="http://singine.io/ontology#catalog/daig">
+    <dcat:title xml:lang="en">Data &amp; AI Governance — DCAT Catalog</dcat:title>
+    <dcat:description xml:lang="en">DCAT view of the DAIG knowledge resources as of 2026-06-18 (C12).</dcat:description>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/singine"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/silkpage"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/collibra"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/databricks"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/snowflake"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/platform-sync"/>
+    <dcat:dataset rdf:resource="http://singine.io/ontology#dataset/assessment-2026-06-18"/>
+  </dcat:Catalog>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/singine">
+    <dcat:title xml:lang="en">Singine Platform</dcat:title>
+    <dcat:description xml:lang="en">Core platform modules: contract_model, temporal, rdf_ontology, collibra_translator, fibo_integration. Period C12.</dcat:description>
+    <singine:assetCode>SING</singine:assetCode>
+    <dcat:landingPage rdf:resource="file:///Users/sina/ws/singine/"/>
+    <singine:logseqPage>Singine</singine:logseqPage>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/silkpage">
+    <dcat:title xml:lang="en">SilkPage</dcat:title>
+    <dcat:description xml:lang="en">XML/XSLT transformation platform. Four output modes: docbook, skos, dcat, calendar. Dev site: dev.silkpage.markupware.com.</dcat:description>
+    <singine:assetCode>SILK</singine:assetCode>
+    <dcat:landingPage rdf:resource="file:///Users/sina/ws/silkpage/"/>
+    <singine:logseqPage>SilkPage</singine:logseqPage>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/collibra">
+    <dcat:title xml:lang="en">Collibra Operating Model</dcat:title>
+    <dcat:description xml:lang="en">Data governance platform at lutino.collibra.com. Core asset types: BTRM, BRUL, DQRL, DSET, ATTR.</dcat:description>
+    <singine:assetCode>COLB</singine:assetCode>
+    <dcat:landingPage rdf:resource="https://lutino.collibra.com/"/>
+    <singine:logseqPage>Collibra Operating Model</singine:logseqPage>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/databricks">
+    <dcat:title xml:lang="en">Databricks</dcat:title>
+    <dcat:description xml:lang="en">Lakehouse metadata source: Unity Catalog catalogs, schemas, tables, notebooks, jobs, model registry entries, permissions, and lineage.</dcat:description>
+    <singine:assetCode>DBRX</singine:assetCode>
+    <singine:logseqPage>Databricks</singine:logseqPage>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/platform-sync"/>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/snowflake">
+    <dcat:title xml:lang="en">Snowflake</dcat:title>
+    <dcat:description xml:lang="en">Cloud data warehouse metadata source: accounts, databases, schemas, tables, views, stages, tasks, streams, masking policies, tags, grants, and query lineage.</dcat:description>
+    <singine:assetCode>SNOW</singine:assetCode>
+    <singine:logseqPage>Snowflake</singine:logseqPage>
+    <skos:related rdf:resource="http://singine.io/ontology#concept/platform-sync"/>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/platform-sync">
+    <dcat:title xml:lang="en">Databricks Snowflake Platform Sync</dcat:title>
+    <dcat:description xml:lang="en">Governed sync route: Databricks and Snowflake metadata to Collibra, then Singine asset-code/obligation registration, then SilkPage publication to SKOS, DCAT, DocBook, and Collibra CSV.</dcat:description>
+    <singine:assetCode>SYNC</singine:assetCode>
+    <singine:logseqPage>Data &amp; AI Governance/Platform Sync</singine:logseqPage>
+    <prov:used rdf:resource="http://singine.io/ontology#dataset/databricks"/>
+    <prov:used rdf:resource="http://singine.io/ontology#dataset/snowflake"/>
+    <prov:wasGeneratedBy rdf:resource="http://singine.io/ontology#activity/platform-sync"/>
+  </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="http://singine.io/ontology#dataset/assessment-2026-06-18">
+    <dcat:title xml:lang="en">DQ Assessment 2026-06-18</dcat:title>
+    <dcat:description xml:lang="en">Workspace health snapshot: 11 DQ dimensions, 2 LOW / 1 LOW-MEDIUM / 8 MEDIUM. BCBS 239 partial compliance. C12.</dcat:description>
+    <singine:assetCode>DQAS</singine:assetCode>
+    <dcat:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-06-18</dcat:issued>
+    <dcat:landingPage rdf:resource="file:///Users/sina/ws/today/assessment-2026-06-18.md"/>
+    <singine:collibraDayXml rdf:resource="file:///Users/sina/ws/today/collibra-day-2026-06-18.xml"/>
+    <singine:notebook rdf:resource="file:///Users/sina/ws/singine/main/singine/notebooks/bcbs239-dq-assessment.ipynb"/>
+  </dcat:Dataset>
+
+  <!-- ================================================================
+       Time Object — Today (OWL-TIME)
+  ================================================================ -->
+
+  <time:Instant rdf:about="http://singine.io/ontology#time/2026-06-18">
+    <skos:prefLabel xml:lang="en">2026-06-18 / 29 Khordad 1405 / 3 Muharram 1448 AH</skos:prefLabel>
+    <time:inXSDDateTimeStamp rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-06-18</time:inXSDDateTimeStamp>
+    <singine:jdn rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2461210</singine:jdn>
+    <singine:jalaliDate>29 Khordad 1405</singine:jalaliDate>
+    <singine:gregorianSeason>Late Spring (3 days to Solstice)</singine:gregorianSeason>
+    <singine:jalaliSeason>Bahar (2 days to Tabestan)</singine:jalaliSeason>
+    <singine:hijriQuarter>Q1 Awwal al-Am — 1448 AH year-opening</singine:hijriQuarter>
+    <singine:periodCode>C12</singine:periodCode>
+    <prov:wasGeneratedBy rdf:resource="http://singine.io/ontology#activity/assessment-2026-06-18"/>
+  </time:Instant>
+
+</rdf:RDF>

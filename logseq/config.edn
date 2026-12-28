@@ -18,7 +18,7 @@
 
  :property-pages/enabled? true
 
- :favorites ["AI Life" "Scenario" "AI Governance" "Data & AI Governance" "Human-AI Relationships Glossary" "Asset Codes" "Collibra Operating Model"]
+ :favorites ["ai life" "silkpage" "scenario" "ai governance" "data & ai governance" "human-ai relationships glossary" "asset codes" "collibra operating model"]
 
  :ref/default-open-blocks-level 2
  :ref/linked-references-collapsed-threshold 50
